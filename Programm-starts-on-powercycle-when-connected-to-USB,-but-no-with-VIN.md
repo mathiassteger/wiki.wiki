@@ -1,2 +1,2 @@
-Some GPIO pins are connected to the external flash memory. If these pins are pulled low (connected to ground), then the program will not load from the flash memory when the power cycles. For example GPIO0 (pin D3 on ESP12E NodeMCU) is connected to the external flash memory.
-Rather use D1 for example.
+Some GPIO pins are connected to the external flash memory. If these pins are pulled low (connected to ground), then the program will not load from the flash memory when the power cycles. GPIO0 (pin D3 on ESP12E NodeMCU) is connected to the external flash memory amongst others.
+Rather use D1 for example for window security sensors, and the like.
