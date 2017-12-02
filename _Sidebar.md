@@ -2,8 +2,7 @@
 * Hardwarespecific
   * ESP8266-ESP-12E-NodeMCU
     * [Digital pins do not work](https://github.com/m-steger/wiki/wiki/ESP8266-ESP-12E-NodeMCU-Digital-pins-do-not-work)
-    * [Program doesn't run on powercycle](https://github.com/m-steger/wiki/wiki/Programm-starts-on-powercycle-when-
-connected-to-USB,-but-no-with-VIN)
+    * [Program doesn't run on powercycle](https://github.com/m-steger/wiki/wiki/Programm-starts-on-powercycle-when-connected-to-USB,-but-no-with-VIN)
   * Lead-Acid Batteries
     * [How much current can you draw?](https://github.com/m-steger/wiki/wiki/How-much-current-can-one-draw)
 * Programmingspecific
